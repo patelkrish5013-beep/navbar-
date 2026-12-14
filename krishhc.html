@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login Page | Krish Patel</title>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Video Background -->
+    <video class="my-vid" autoplay loop muted playsinline>
+        <source src="krish.mp4" type="video/mp4">
+    </video>
+
+    <!-- Navbar -->
+    <nav>
+        <ul>
+            <li><a href="#">Krish Patel</a></li>
+            <li class="hideOnMobile"><a href="#">Blog</a></li>
+            <li class="hideOnMobile"><a href="#">About</a></li>
+            <li class="hideOnMobile"><a href="#">Form</a></li>
+            <li class="hideOnMobile"><a href="#">Login</a></li>
+
+            <li class="menu-btn">
+                <button onclick="showsidebar()" aria-label="Open menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </li>
+        </ul>
+
+        <!-- Sidebar -->
+        <ul class="sidebar">
+            <li>
+                <button onclick="hidesidebar()" aria-label="Close menu">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </li>
+
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Form</a></li>
+            <li><a href="#">Login</a></li>
+        </ul>
+    </nav>
+
+    <!-- Login Form -->
+    <div class="bg">
+        <div class="wrapper">
+
+            <form action="">
+                <h1>Login</h1>
+
+                <div class="input-box">
+                    <input type="text"
+                        placeholder="Username"
+                        aria-label="Username"
+                        required>
+
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+                <div class="input-box">
+                    <input type="password"
+                        placeholder="Password"
+                        aria-label="Password"
+                        required>
+
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+
+                <div class="remember-forgot">
+                    <label>
+                        <input type="checkbox">
+                        Remember me
+                    </label>
+
+                    <a href="#">Forgot Password?</a>
+                </div>
+
+                <button class="btn" type="submit">
+                    Login
+                </button>
+
+                <div class="register-link">
+                    <p>
+                        Don't have an account?
+                        <a href="#">Register</a>
+                    </p>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
