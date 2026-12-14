@@ -1,245 +1,277 @@
-*{
-   margin: 0;
-  padding: 0;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-
-video{
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  object-fit:cover;
-  z-index: -3;
-}
- body{
-     min-height: 100vh; 
-    /* background-image: url(laptop.jpg); */
-    
-    background-size:cover;
-    background-position: center;
-    background-repeat:no-repeat ;
+body {
+    min-height: 100vh;
+    background: #111;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
- }
+}
 
+/* Video Background */
 
-.bg{
+video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* Login Container */
+
+.bg {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;  
-} 
+    min-height: 100vh;
+    padding: 80px 20px 30px;
+}
 
-.wapper{
+/* Glass Login Card */
+
+.wrapper {
     width: 420px;
-    background-color: transparent;
-    border: 2px solid rgba(255,255,255,0.2);
+    max-width: 100%;
+    background: rgba(0, 0, 0, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
     color: white;
-     /* backdrop-filter: blur(20px);   */
-    box-shadow: 0 0 10px rgba(0,0,0,.2);
-    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
     padding: 30px 40px;
-  }
+}
 
-  .wapper h1{
-     font-size: 36px;
-      text-align: center;
-      
-  }
+.wrapper h1 {
+    font-size: 36px;
+    text-align: center;
+}
 
-  .wapper .input-box{
+/* Input Fields */
+
+.input-box {
     position: relative;
     width: 100%;
     height: 50px;
     margin: 30px 0;
-  }
+}
 
-  .input-box input{
-    width: 98%;
-    height: 98%;
+.input-box input {
+    width: 100%;
+    height: 100%;
     background: transparent;
-    border: none;
+    border: 2px solid rgba(255, 255, 255, 0.2);
     outline: none;
-    border: 2px solid rgba(255,255,255,0.2);
     border-radius: 40px;
-    font-size: 16px; 
+    font-size: 16px;
     color: white;
-    /* padding: 20px 45px 20px 20px; */
-  } 
+    padding: 15px 45px 15px 20px;
+    transition: 0.3s;
+}
 
-   .input-box input::placeholder{
+.input-box input:focus {
+    border-color: white;
+}
+
+.input-box input::placeholder {
     color: white;
-  }
+}
 
-  .input-box i{
+.input-box i {
     position: absolute;
     right: 20px;
     top: 50%;
     transform: translateY(-50%);
-    font-size: 20px;
-  }
+    font-size: 18px;
+    pointer-events: none;
+}
 
-  .wapper .remember-forgot{
-    font-size: 14.5px;
+/* Remember and Forgot Password */
+
+.remember-forgot {
+    font-size: 14px;
     display: flex;
     justify-content: space-between;
-    margin-right: -15px 0 15px;
-  }
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: -15px 0 20px;
+}
 
-  .wapper .remember-forgot label input{
+.remember-forgot label input {
     margin-right: 3px;
-    accent-color: #fff;
-  }
+    accent-color: white;
+}
 
-  .remember-forgot a{
+.remember-forgot a {
     color: white;
     text-decoration: none;
-  }
+}
 
-  .remember-forgot a:hover{
+.remember-forgot a:hover {
     text-decoration: underline;
-  }
+}
 
-  .wapper .btn{
+/* Login Button */
+
+.btn {
     width: 100%;
     height: 45px;
     border: none;
-    outline: none;
     background: white;
-    border-shadow: 0 0 10px rgba(0,0,0,0.1);
+    color: #333;
+    border-radius: 40px;
     font-size: 16px;
     font-weight: 600;
-    border-radius: 40px;
-    color:#333;
     cursor: pointer;
-  }
-  .wapper .register-link{
-    text-align: center;
-    font-size: 14.5px;
-    margin: 20px 0 15px;
-  }
-
-  .register-link p a{
-    color: white;
-    text-decoration: none;
-  }
-
-  .register-link p a:hover{
-    text-decoration: underline;
-  } 
-
-
-.btn{
-    padding: 1em 2em;
-    background-color: black; 
-    border: none;
-    color: #f0f0f0;
-    border-radius: 1000px;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    position: relative;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    transition: 0.3s;
 }
-  .btn::after{
-    content: '';
-    position: absolute;
-    height: 107%;
-    width: 102%;
-    border-radius: 1000px;
-    background-image:linear-gradient(to bottom right,#1dcf76,#229ebd);
-    z-index: -1;
-  }   
- .btn:hover{
-  z-index: 0;
-  box-shadow: 40px 0 100px #2bff00, -40px 0 100px #10c076;
-    animation: glowing 1.5s linear infinite;
- } 
 
+.btn:hover {
+    color: white;
+    background: #111;
+    animation: glowing 1.5s infinite alternate;
+}
 
+@keyframes glowing {
+    from {
+        box-shadow: 10px 0 30px #1dcf76,
+                   -10px 0 30px #229ebd;
+    }
 
+    to {
+        box-shadow: 10px 0 40px #ff9100,
+                   -10px 0 40px #3f10c0;
+    }
+}
 
+/* Register Link */
 
+.register-link {
+    text-align: center;
+    font-size: 14px;
+    margin: 20px 0 15px;
+}
 
+.register-link a {
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+}
 
- 
-  nav{
-       flex-direction: row;
-     position: fixed;
-     height: 50px;
-     z-index: 999; 
-    top: 0px;
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* Navbar */
+
+nav {
+    position: fixed;
+    top: 0;
     left: 0;
     right: 0;
-    /* background-color: rgb(193, 230, 202); */
-    box-shadow: 3px 3px 5px rgba(129, 129, 129, 0.1);
+    height: 60px;
+    z-index: 999;
+    background: rgba(0, 0, 0, 0.15);
     backdrop-filter: blur(20px);
-  }
+}
 
- 
-
-  nav ul{
+nav ul {
     width: 100%;
     list-style: none;
     display: flex;
     justify-content: flex-end;
     align-items: center;
-     /* background-color: black;   */
-  }
-  nav li{
-     height: 50px;
+}
 
-  }
-  nav a{
+nav li {
+    height: 60px;
+}
+
+nav a {
     height: 100%;
     padding: 0 30px;
-    text-decoration: none;
     display: flex;
     align-items: center;
-     color: black; 
-  }
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
 
-   nav a:hover{
-    border: solid 1px white;
-     border-radius: 10px;
-  }
-  nav li:first-child{
-     margin-right: auto;
-  } 
-  nav li i{
-      color:black;
-      padding: 18px 30px;
-  }
-  .sidebar{
+nav a:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+}
+
+nav li:first-child {
+    margin-right: auto;
+}
+
+nav button {
+    height: 100%;
+    padding: 0 25px;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.menu-btn {
+    display: none;
+}
+
+/* Sidebar */
+
+.sidebar {
     position: fixed;
     top: 0;
     right: 0;
     height: 100vh;
     width: 250px;
-    z-index: 999;
-    background-color:rgba(49, 160, 68, 0.329) ;
-    backdrop-filter: blur(10px);
-    box-shadow: -10px 0 10px rgba(12, 185, 21, 0.1);
+    z-index: 1000;
+    background: rgba(20, 20, 20, 0.95);
+    backdrop-filter: blur(20px);
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.2);
     display: none;
     flex-direction: column;
     align-items: flex-start;
     justify-content: flex-start;
 }
-.sidebar li{
-    width: 100%;
-    color: black;
-}
-.sidebar a{
+
+.sidebar li {
     width: 100%;
 }
-/* @media(max-width:800px){
-     .hideOnMobile{
+
+.sidebar a {
+    width: 100%;
+}
+
+/* Responsive Design */
+
+@media (max-width: 800px) {
+    .hideOnMobile {
         display: none;
-     }
+    }
+
+    .menu-btn {
+        display: block;
+    }
 }
-@media  (max-width: 400px) {
-    .sidebar{
+
+@media (max-width: 480px) {
+    .sidebar {
         width: 100%;
     }
-} */
+
+    .wrapper {
+        padding: 25px 20px;
+    }
+
+    .remember-forgot {
+        font-size: 12px;
+    }
+}
