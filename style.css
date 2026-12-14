@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 * {
     margin: 0;
     padding: 0;
@@ -54,10 +55,64 @@ video {
 /* Input Fields */
 
 .input-box {
+=======
+*{
+   margin: 0;
+  padding: 0;
+}
+
+
+video{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit:cover;
+  z-index: -3;
+}
+ body{
+     min-height: 100vh; 
+    /* background-image: url(laptop.jpg); */
+    
+    background-size:cover;
+    background-position: center;
+    background-repeat:no-repeat ;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+
+
+.bg{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;  
+} 
+
+.wapper{
+    width: 420px;
+    background-color: transparent;
+    border: 2px solid rgba(255,255,255,0.2);
+    color: white;
+     /* backdrop-filter: blur(20px);   */
+    box-shadow: 0 0 10px rgba(0,0,0,.2);
+    border-radius: 10px;
+    padding: 30px 40px;
+  }
+
+  .wapper h1{
+     font-size: 36px;
+      text-align: center;
+      
+  }
+
+  .wapper .input-box{
+>>>>>>> origin/main
     position: relative;
     width: 100%;
     height: 50px;
     margin: 30px 0;
+<<<<<<< HEAD
 }
 
 .input-box input {
@@ -82,10 +137,33 @@ video {
 }
 
 .input-box i {
+=======
+  }
+
+  .input-box input{
+    width: 98%;
+    height: 98%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid rgba(255,255,255,0.2);
+    border-radius: 40px;
+    font-size: 16px; 
+    color: white;
+    /* padding: 20px 45px 20px 20px; */
+  } 
+
+   .input-box input::placeholder{
+    color: white;
+  }
+
+  .input-box i{
+>>>>>>> origin/main
     position: absolute;
     right: 20px;
     top: 50%;
     transform: translateY(-50%);
+<<<<<<< HEAD
     font-size: 18px;
     pointer-events: none;
 }
@@ -180,11 +258,117 @@ nav {
 }
 
 nav ul {
+=======
+    font-size: 20px;
+  }
+
+  .wapper .remember-forgot{
+    font-size: 14.5px;
+    display: flex;
+    justify-content: space-between;
+    margin-right: -15px 0 15px;
+  }
+
+  .wapper .remember-forgot label input{
+    margin-right: 3px;
+    accent-color: #fff;
+  }
+
+  .remember-forgot a{
+    color: white;
+    text-decoration: none;
+  }
+
+  .remember-forgot a:hover{
+    text-decoration: underline;
+  }
+
+  .wapper .btn{
+    width: 100%;
+    height: 45px;
+    border: none;
+    outline: none;
+    background: white;
+    border-shadow: 0 0 10px rgba(0,0,0,0.1);
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 40px;
+    color:#333;
+    cursor: pointer;
+  }
+  .wapper .register-link{
+    text-align: center;
+    font-size: 14.5px;
+    margin: 20px 0 15px;
+  }
+
+  .register-link p a{
+    color: white;
+    text-decoration: none;
+  }
+
+  .register-link p a:hover{
+    text-decoration: underline;
+  } 
+
+
+.btn{
+    padding: 1em 2em;
+    background-color: black; 
+    border: none;
+    color: #f0f0f0;
+    border-radius: 1000px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+  .btn::after{
+    content: '';
+    position: absolute;
+    height: 107%;
+    width: 102%;
+    border-radius: 1000px;
+    background-image:linear-gradient(to bottom right,#1dcf76,#229ebd);
+    z-index: -1;
+  }   
+ .btn:hover{
+  z-index: 0;
+  box-shadow: 40px 0 100px #2bff00, -40px 0 100px #10c076;
+    animation: glowing 1.5s linear infinite;
+ } 
+
+
+
+
+
+
+
+ 
+  nav{
+       flex-direction: row;
+     position: fixed;
+     height: 50px;
+     z-index: 999; 
+    top: 0px;
+    left: 0;
+    right: 0;
+    /* background-color: rgb(193, 230, 202); */
+    box-shadow: 3px 3px 5px rgba(129, 129, 129, 0.1);
+    backdrop-filter: blur(20px);
+  }
+
+ 
+
+  nav ul{
+>>>>>>> origin/main
     width: 100%;
     list-style: none;
     display: flex;
     justify-content: flex-end;
     align-items: center;
+<<<<<<< HEAD
 }
 
 nav li {
@@ -227,20 +411,57 @@ nav button {
 /* Sidebar */
 
 .sidebar {
+=======
+     /* background-color: black;   */
+  }
+  nav li{
+     height: 50px;
+
+  }
+  nav a{
+    height: 100%;
+    padding: 0 30px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+     color: black; 
+  }
+
+   nav a:hover{
+    border: solid 1px white;
+     border-radius: 10px;
+  }
+  nav li:first-child{
+     margin-right: auto;
+  } 
+  nav li i{
+      color:black;
+      padding: 18px 30px;
+  }
+  .sidebar{
+>>>>>>> origin/main
     position: fixed;
     top: 0;
     right: 0;
     height: 100vh;
     width: 250px;
+<<<<<<< HEAD
     z-index: 1000;
     background: rgba(20, 20, 20, 0.95);
     backdrop-filter: blur(20px);
     box-shadow: -10px 0 30px rgba(0, 0, 0, 0.2);
+=======
+    z-index: 999;
+    background-color:rgba(49, 160, 68, 0.329) ;
+    backdrop-filter: blur(10px);
+    box-shadow: -10px 0 10px rgba(12, 185, 21, 0.1);
+>>>>>>> origin/main
     display: none;
     flex-direction: column;
     align-items: flex-start;
     justify-content: flex-start;
 }
+<<<<<<< HEAD
 
 .sidebar li {
     width: 100%;
@@ -275,3 +496,22 @@ nav button {
         font-size: 12px;
     }
 }
+=======
+.sidebar li{
+    width: 100%;
+    color: black;
+}
+.sidebar a{
+    width: 100%;
+}
+/* @media(max-width:800px){
+     .hideOnMobile{
+        display: none;
+     }
+}
+@media  (max-width: 400px) {
+    .sidebar{
+        width: 100%;
+    }
+} */
+>>>>>>> origin/main
